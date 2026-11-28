@@ -47,7 +47,7 @@ An interactive, cross-platform Project File Tree Sidebar extension for **Antigra
 
 #### B. 命令行一键安装（PowerShell / Git）
 ```powershell
-git clone https://github.com/arco651749/workspace-file-tree.git "$env:USERPROFILE\.gemini\config\plugins\workspace-file-tree"
+git clone https://github.com/Reach-001/workspace-file-tree.git "$env:USERPROFILE\.gemini\config\plugins\workspace-file-tree"
 ```
 然后右键你的 Antigravity 桌面快捷方式 → **属性** → 在「目标」末尾加上空格和 `--remote-debugging-port=9222`（用于启用拖拽进聊天框、原生标签页跳转和多图左右切换）：
 ```text
@@ -63,7 +63,7 @@ git clone https://github.com/arco651749/workspace-file-tree.git "$env:USERPROFIL
 
 #### 1. 克隆到插件目录
 ```bash
-git clone https://github.com/arco651749/workspace-file-tree.git ~/.gemini/config/plugins/workspace-file-tree
+git clone https://github.com/Reach-001/workspace-file-tree.git ~/.gemini/config/plugins/workspace-file-tree
 ```
 
 #### 2. 开启插件
